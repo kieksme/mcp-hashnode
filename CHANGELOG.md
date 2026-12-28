@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/kieksme/mcp-hashnode/compare/hashnode-mcp-v2.1.0...hashnode-mcp-v2.1.1) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the npm_and_yarn group across 1 directory with 3 updates ([#20](https://github.com/kieksme/mcp-hashnode/issues/20)) ([a0eca4c](https://github.com/kieksme/mcp-hashnode/commit/a0eca4c39f9fc3d4663161954f921d18e340aec5))
+
 ## [2.1.0](https://github.com/kieksme/mcp-hashnode/compare/hashnode-mcp-v2.0.1...hashnode-mcp-v2.1.0) (2026-10-31)
 
 
